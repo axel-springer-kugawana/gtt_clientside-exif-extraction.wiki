@@ -12,6 +12,8 @@ Extract image geo location from realestate images to be stored as image meta dat
 
 [[ Example Code ]]
 
+[[ Resource Links ]]
+
 [[ License ]]
 
 [[ Notes ]]
