@@ -1,4 +1,4 @@
-EXIFImage.js Javascript Library
+Welcome the the EXIFImage.js Javascript Library Wiki
 
 ## Description
 This project contains a small javascript library (EXIFImage.js) used to extract EXIF data from images within the browser.
