@@ -10,4 +10,4 @@ Extract image geo location from realestate images to be stored as image meta dat
 
 ## Table of Content
 
-[[ Lisence ]]
+[[ License ]]
