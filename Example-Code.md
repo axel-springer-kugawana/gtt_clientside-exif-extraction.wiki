@@ -1,4 +1,6 @@
-## Code Example ##
+## Code snippet ##
+
+The following is an example for creating a sample project using EXIFImage.js to extract geo coordinates from a jpg image.
 
 **Note**:
 In case you dont have an image with exif data there is one available with the project for testing called: exif-example.jpg
